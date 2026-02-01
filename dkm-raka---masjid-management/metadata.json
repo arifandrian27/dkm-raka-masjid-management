@@ -1,0 +1,8 @@
+{
+  "name": "DKM RAKA - Masjid Management",
+  "description": "A comprehensive mosque management system featuring financial tracking, congregation management, asset tracking, ZISWAF, and AI-powered DKM support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
